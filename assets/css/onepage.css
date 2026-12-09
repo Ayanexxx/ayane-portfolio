@@ -4,7 +4,7 @@ body.one{background:var(--bg,#fff)}
 .one-head{background:#0F2238;color:#F1ECE0;padding:3.2rem 0 2.6rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.07'%3E%3Ccircle cx='0' cy='24' r='8'/%3E%3Ccircle cx='0' cy='24' r='16'/%3E%3Ccircle cx='24' cy='24' r='8'/%3E%3Ccircle cx='24' cy='24' r='16'/%3E%3Ccircle cx='48' cy='24' r='8'/%3E%3Ccircle cx='48' cy='24' r='16'/%3E%3Ccircle cx='12' cy='12' r='8'/%3E%3Ccircle cx='36' cy='12' r='8'/%3E%3C/g%3E%3C/svg%3E")}
 .one-head .name-en{letter-spacing:.3em;font-size:.8rem;margin:0 0 .6rem;color:#C9B27C}
 .one-head h1{font-family:var(--serif);font-size:clamp(1.9rem,5vw,2.6rem);margin:0 0 .8rem;color:#fff;display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
-.one-head .seal{display:inline-flex;width:1.7rem;height:1.7rem;align-items:center;justify-content:center;background:#B5412E;color:#fff;font-size:1rem}
+.x-seal{display:inline-flex;width:1.7rem;height:1.7rem;align-items:center;justify-content:center;background:#B5412E;color:#fff;font-size:1rem}
 .one-head .lead{color:#F1ECE0;margin:0;max-width:34em;line-height:1.9}
 .one-head .btn{margin-top:1rem;background:#F1ECE0;color:#0F2238;border-color:#F1ECE0}
 .one main h2{font-family:var(--serif);font-size:1.3rem;margin:3rem 0 1.4rem;color:#0F2238;border-bottom:1px solid var(--line,#ddd);padding-bottom:.6rem}
@@ -25,6 +25,8 @@ body.one{background:var(--bg,#fff)}
 .site-body .role b{color:#2A4B6E;margin-right:.7rem;font-family:var(--serif)}
 .site-body .links{margin-top:auto;padding-top:.6rem;display:flex;flex-wrap:wrap;gap:.6rem}
 .site-body .btn{padding:.5rem 1.1rem;font-size:.85rem}
+.site-body .tags{list-style:none;margin:0 0 .8rem;padding:0;display:flex;flex-wrap:wrap;gap:.35rem}
+.site-body .tags li{font-size:.76rem;color:#2A4B6E;background:#EEF1F5;padding:.2rem .6rem;border-radius:2px}
 .more ul{list-style:none;margin:0;padding:0}
 .more li{padding:.7rem 0;border-bottom:1px solid var(--line,#ddd);line-height:1.8;font-size:.93rem}
 .more li b{font-family:var(--serif);margin-right:.5rem}
